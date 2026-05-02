@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+openai
+chromadb
+pypdf
+python-multipart
+scikit-learn
+tiktoken
